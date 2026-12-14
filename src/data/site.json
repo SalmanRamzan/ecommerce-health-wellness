@@ -1,0 +1,255 @@
+{
+  "folder": "HealthWellness",
+  "slug": "health-wellness",
+  "brand": "VITAL DAYS",
+  "niche": "Health & wellness",
+  "slogan": "Wellness, without the noise.",
+  "line": "Daily essentials for a more balanced routine.",
+  "about": "Vital Days is a fictional wellness shop for thoughtful rituals, simple ingredients, and steady progress.",
+  "tone": "soft",
+  "colors": [
+    "#f1f5ef",
+    "#263a35",
+    "#819e88",
+    "#dee9dc"
+  ],
+  "hero": "/media/hero.jpg",
+  "categories": [
+    {
+      "name": "Supplements",
+      "slug": "supplements",
+      "image": "/media/category-0.svg",
+      "description": "Explore our supplements edit."
+    },
+    {
+      "name": "Movement",
+      "slug": "movement",
+      "image": "/media/category-1.svg",
+      "description": "Explore our movement edit."
+    },
+    {
+      "name": "Sleep",
+      "slug": "sleep",
+      "image": "/media/category-2.svg",
+      "description": "Explore our sleep edit."
+    },
+    {
+      "name": "Mindfulness",
+      "slug": "mindfulness",
+      "image": "/media/category-3.svg",
+      "description": "Explore our mindfulness edit."
+    },
+    {
+      "name": "Nutrition",
+      "slug": "nutrition",
+      "image": "/media/category-4.svg",
+      "description": "Explore our nutrition edit."
+    },
+    {
+      "name": "Recovery",
+      "slug": "recovery",
+      "image": "/media/category-5.svg",
+      "description": "Explore our recovery edit."
+    }
+  ],
+  "products": [
+    {
+      "name": "Daily Multi Capsules",
+      "slug": "daily-multi-capsules",
+      "category": "supplements",
+      "price": 28,
+      "oldPrice": 34,
+      "badge": "Best seller",
+      "image": "/media/product-0.svg",
+      "description": "A considered daily multi capsules for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Vitamin D Drops",
+      "slug": "vitamin-d-drops",
+      "category": "supplements",
+      "price": 19,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-1.svg",
+      "description": "A considered vitamin d drops for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Everyday Yoga Mat",
+      "slug": "everyday-yoga-mat",
+      "category": "movement",
+      "price": 54,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-2.svg",
+      "description": "A considered everyday yoga mat for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Resistance Band Set",
+      "slug": "resistance-band-set",
+      "category": "movement",
+      "price": 24,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-3.svg",
+      "description": "A considered resistance band set for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Sleep Ritual Tea",
+      "slug": "sleep-ritual-tea",
+      "category": "sleep",
+      "price": 18,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-4.svg",
+      "description": "A considered sleep ritual tea for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Weighted Eye Pillow",
+      "slug": "weighted-eye-pillow",
+      "category": "sleep",
+      "price": 32,
+      "oldPrice": 38,
+      "badge": "Best seller",
+      "image": "/media/product-5.svg",
+      "description": "A considered weighted eye pillow for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Guided Journal",
+      "slug": "guided-journal",
+      "category": "mindfulness",
+      "price": 22,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-6.svg",
+      "description": "A considered guided journal for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Breathing Timer",
+      "slug": "breathing-timer",
+      "category": "mindfulness",
+      "price": 39,
+      "oldPrice": null,
+      "badge": "New",
+      "image": "/media/product-7.svg",
+      "description": "A considered breathing timer for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Plant Protein Blend",
+      "slug": "plant-protein-blend",
+      "category": "nutrition",
+      "price": 42,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-8.svg",
+      "description": "A considered plant protein blend for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Greens Daily Mix",
+      "slug": "greens-daily-mix",
+      "category": "nutrition",
+      "price": 38,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-9.svg",
+      "description": "A considered greens daily mix for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Recovery Bath Soak",
+      "slug": "recovery-bath-soak",
+      "category": "recovery",
+      "price": 26,
+      "oldPrice": 31,
+      "badge": "Best seller",
+      "image": "/media/product-10.svg",
+      "description": "A considered recovery bath soak for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Muscle Relief Roller",
+      "slug": "muscle-relief-roller",
+      "category": "recovery",
+      "price": 29,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-11.svg",
+      "description": "A considered muscle relief roller for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this a real online store?",
+      "a": "This is a storefront demo with sample products and prices. Checkout and account screens are for demonstration only."
+    },
+    {
+      "q": "Can I place an order?",
+      "a": "You can explore the cart and checkout flow, but no payment or order is submitted."
+    },
+    {
+      "q": "Are these product images and details final?",
+      "a": "No. Product names, prices, and artwork are placeholder content for this niche storefront."
+    },
+    {
+      "q": "How can I contact the store?",
+      "a": "Use the contact page to preview the form. Messages are not sent from this demo."
+    }
+  ]
+}
